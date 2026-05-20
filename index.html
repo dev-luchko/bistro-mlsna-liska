@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mlsná Líška — Bistro & Rozvoz</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== ШАПКА / HEADER ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+
+      <a href="#" class="logo">
+        <span class="logo__icon">🦊</span>
+        <span class="logo__text">Mlsná Líška</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#menu" class="nav__link" data-cs="Menu" data-en="Menu">Menu</a>
+        <a href="#about" class="nav__link" data-cs="O nás" data-en="About">O nás</a>
+        <a href="#order" class="nav__link" data-cs="Objednat" data-en="Order">Objednat</a>
+        <a href="#contact" class="nav__link" data-cs="Kontakt" data-en="Contact">Kontakt</a>
+      </nav>
+
+      <div class="header__actions">
+        <!-- Переключатель языка -->
+        <button class="lang-btn" id="langBtn">EN</button>
+
+        <!-- Кнопка корзины -->
+        <button class="cart-btn" id="cartBtn" aria-label="Košík">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <!-- Бургер-меню для мобильных -->
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ========== ГЕРОЙ / HERO ========== -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="hero__tag" data-cs="Čerstvé · Domácí · Chutné" data-en="Fresh · Homemade · Delicious">Čerstvé · Domácí · Chutné</p>
+        <h1 class="hero__title" data-cs="Bistro, které<br>voní domovem" data-en="Bistro that<br>smells like home">Bistro, které<br>voní domovem</h1>
+        <p class="hero__sub" data-cs="Rozvoz po Praze i osobní odběr. Objednejte si přímo z pohodlí domova." data-en="Delivery in Prague and pickup. Order from the comfort of your home.">Rozvoz po Praze i osobní odběr. Objednejte si přímo z pohodlí domova.</p>
+        <div class="hero__btns">
+          <a href="#menu" class="btn btn--primary" data-cs="Zobrazit menu" data-en="View menu">Zobrazit menu</a>
+          <a href="#order" class="btn btn--outline" data-cs="Objednat nyní" data-en="Order now">Objednat nyní</a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <div class="hero__plate">🍔</div>
+      </div>
+    </div>
+    <!-- Волна снизу -->
+    <div class="hero__wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fdf6ee"/></svg>
+    </div>
+  </section>
+
+  <!-- ========== О НАС / ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__text">
+        <h2 class="section-title" data-cs="Proč Mlsná Líška?" data-en="Why Mlsná Líška?">Proč Mlsná Líška?</h2>
+        <p data-cs="Jsme malé bistro v srdci Prahy. Vaříme s láskou z čerstvých surovin každý den. Žádné mražené polotovary — jen poctivé jídlo jako od mámy." data-en="We are a small bistro in the heart of Prague. We cook with love from fresh ingredients every day. No frozen meals — just honest food like from mom.">Jsme malé bistro v srdci Prahy. Vaříme s láskou z čerstvých surovin každý den. Žádné mražené polotovary — jen poctivé jídlo jako od mámy.</p>
+      </div>
+      <div class="about__cards">
+        <div class="about__card">
+          <span class="about__icon">🕐</span>
+          <h3 data-cs="Rozvoz 30–50 min" data-en="Delivery 30–50 min">Rozvoz 30–50 min</h3>
+          <p data-cs="Rychle a horké" data-en="Fast and hot">Rychle a horké</p>
+        </div>
+        <div class="about__card">
+          <span class="about__icon">🌿</span>
+          <h3 data-cs="Čerstvé suroviny" data-en="Fresh ingredients">Čerstvé suroviny</h3>
+          <p data-cs="Každý den nové" data-en="New every day">Každý den nové</p>
+        </div>
+        <div class="about__card">
+          <span class="about__icon">💳</span>
+          <h3 data-cs="Snadná platba" data-en="Easy payment">Snadná platba</h3>
+          <p data-cs="Online i hotově" data-en="Online or cash">Online i hotově</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== МЕНЮ / MENU ========== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <h2 class="section-title text-center" data-cs="Naše menu" data-en="Our menu">Naše menu</h2>
+
+      <!-- Вкладки категорий -->
+      <div class="menu-tabs" id="menuTabs">
+        <button class="menu-tab active" data-category="all" data-cs="Vše" data-en="All">Vše</button>
+        <button class="menu-tab" data-category="pizza" data-cs="Pizza" data-en="Pizza">Pizza</button>
+        <button class="menu-tab" data-category="kebab" data-cs="Kebab" data-en="Kebab">Kebab</button>
+        <button class="menu-tab" data-category="burger" data-cs="Burgery" data-en="Burgers">Burgery</button>
+        <button class="menu-tab" data-category="meat" data-cs="Tažené maso" data-en="Pulled meat">Tažené maso</button>
+        <button class="menu-tab" data-category="sides" data-cs="Přílohy" data-en="Sides">Přílohy</button>
+        <button class="menu-tab" data-category="daily" data-cs="Denní menu" data-en="Daily menu">Denní menu</button>
+      </div>
+
+      <!-- Карточки блюд -->
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- PIZZA -->
+        <div class="menu-card" data-category="pizza">
+          <div class="menu-card__emoji">🍕</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Margherita</h3>
+            <p class="menu-card__desc" data-cs="Rajčatová omáčka, mozzarella, bazalka" data-en="Tomato sauce, mozzarella, basil">Rajčatová omáčka, mozzarella, bazalka</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">149 Kč</span>
+              <button class="add-btn" data-name="Margherita" data-price="149" data-emoji="🍕" data-cs="Margherita" data-en="Margherita">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pizza">
+          <div class="menu-card__emoji">🍕</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Diavola</h3>
+            <p class="menu-card__desc" data-cs="Pikantní salám, chilli, mozzarella" data-en="Spicy salami, chilli, mozzarella">Pikantní salám, chilli, mozzarella</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">169 Kč</span>
+              <button class="add-btn" data-name="Diavola" data-price="169" data-emoji="🍕" data-cs="Diavola" data-en="Diavola">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pizza">
+          <div class="menu-card__emoji">🍕</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Quattro Formaggi</h3>
+            <p class="menu-card__desc" data-cs="Čtyři druhy sýra, rozmarýn" data-en="Four types of cheese, rosemary">Čtyři druhy sýra, rozmarýn</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">179 Kč</span>
+              <button class="add-btn" data-name="Quattro Formaggi" data-price="179" data-emoji="🍕" data-cs="Quattro Formaggi" data-en="Quattro Formaggi">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- KEBAB -->
+        <div class="menu-card" data-category="kebab">
+          <div class="menu-card__emoji">🌯</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Kebab v pitě</h3>
+            <p class="menu-card__desc" data-cs="Kuřecí nebo hovězí, zelenina, omáčka" data-en="Chicken or beef, vegetables, sauce">Kuřecí nebo hovězí, zelenina, omáčka</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">139 Kč</span>
+              <button class="add-btn" data-name="Kebab v pitě" data-price="139" data-emoji="🌯" data-cs="Kebab v pitě" data-en="Kebab in pita">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="kebab">
+          <div class="menu-card__emoji">🥙</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Kebab na talíři</h3>
+            <p class="menu-card__desc" data-cs="S rýží, salátem a jogurtovou omáčkou" data-en="With rice, salad and yogurt sauce">S rýží, salátem a jogurtovou omáčkou</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">159 Kč</span>
+              <button class="add-btn" data-name="Kebab na talíři" data-price="159" data-emoji="🥙" data-cs="Kebab na talíři" data-en="Kebab on plate">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BURGER -->
+        <div class="menu-card" data-category="burger">
+          <div class="menu-card__emoji">🍔</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Líška Burger</h3>
+            <p class="menu-card__desc" data-cs="Hovězí patty, sýr cheddar, karamelizovaná cibulka, BBQ" data-en="Beef patty, cheddar cheese, caramelized onion, BBQ">Hovězí patty, sýr cheddar, karamelizovaná cibulka, BBQ</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">189 Kč</span>
+              <button class="add-btn" data-name="Líška Burger" data-price="189" data-emoji="🍔" data-cs="Líška Burger" data-en="Fox Burger">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="burger">
+          <div class="menu-card__emoji">🍔</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Crispy Chicken</h3>
+            <p class="menu-card__desc" data-cs="Křupavé kuře, coleslaw, jalapeños" data-en="Crispy chicken, coleslaw, jalapeños">Křupavé kuře, coleslaw, jalapeños</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">175 Kč</span>
+              <button class="add-btn" data-name="Crispy Chicken" data-price="175" data-emoji="🍔" data-cs="Crispy Chicken" data-en="Crispy Chicken">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAŽENÉ MASO -->
+        <div class="menu-card" data-category="meat">
+          <div class="menu-card__emoji">🥩</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Pulled Pork</h3>
+            <p class="menu-card__desc" data-cs="Tažené vepřové, briošová bulka, coleslaw" data-en="Pulled pork, brioche bun, coleslaw">Tažené vepřové, briošová bulka, coleslaw</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">195 Kč</span>
+              <button class="add-btn" data-name="Pulled Pork" data-price="195" data-emoji="🥩" data-cs="Pulled Pork" data-en="Pulled Pork">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="meat">
+          <div class="menu-card__emoji">🍖</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Pulled Beef</h3>
+            <p class="menu-card__desc" data-cs="Tažené hovězí, pikantní omáčka, tortilla" data-en="Pulled beef, spicy sauce, tortilla">Tažené hovězí, pikantní omáčka, tortilla</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">215 Kč</span>
+              <button class="add-btn" data-name="Pulled Beef" data-price="215" data-emoji="🍖" data-cs="Pulled Beef" data-en="Pulled Beef">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PŘÍLOHY / ГАРНИРЫ -->
+        <div class="menu-card" data-category="sides">
+          <div class="menu-card__emoji">🍟</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Hranolky</h3>
+            <p class="menu-card__desc" data-cs="Křupavé hranolky s dipem dle výběru" data-en="Crispy fries with dip of your choice">Křupavé hranolky s dipem dle výběru</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">69 Kč</span>
+              <button class="add-btn" data-name="Hranolky" data-price="69" data-emoji="🍟" data-cs="Hranolky" data-en="Fries">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="sides">
+          <div class="menu-card__emoji">🥗</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Salát</h3>
+            <p class="menu-card__desc" data-cs="Čerstvý salát se zálivkou" data-en="Fresh salad with dressing">Čerstvý salát se zálivkou</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">79 Kč</span>
+              <button class="add-btn" data-name="Salát" data-price="79" data-emoji="🥗" data-cs="Salát" data-en="Salad">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- DENNÍ MENU -->
+        <div class="menu-card menu-card--daily" data-category="daily">
+          <div class="menu-card__badge" data-cs="Dnes" data-en="Today">Dnes</div>
+          <div class="menu-card__emoji">🍲</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name" data-cs="Polévka dne" data-en="Soup of the day">Polévka dne</h3>
+            <p class="menu-card__desc" data-cs="Hovězí vývar se zeleninou" data-en="Beef broth with vegetables">Hovězí vývar se zeleninou</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">49 Kč</span>
+              <button class="add-btn" data-name="Polévka dne" data-price="49" data-emoji="🍲" data-cs="Polévka dne" data-en="Soup of the day">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card menu-card--daily" data-category="daily">
+          <div class="menu-card__badge" data-cs="Dnes" data-en="Today">Dnes</div>
+          <div class="menu-card__emoji">🍛</div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name" data-cs="Hlavní chod" data-en="Main course">Hlavní chod</h3>
+            <p class="menu-card__desc" data-cs="Svíčková na smetaně s houskovým knedlíkem" data-en="Beef sirloin in cream sauce with bread dumplings">Svíčková na smetaně s houskovým knedlíkem</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">159 Kč</span>
+              <button class="add-btn" data-name="Svíčková" data-price="159" data-emoji="🍛" data-cs="Svíčková" data-en="Beef sirloin">
+                <span data-cs="Přidat" data-en="Add">Přidat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== КОРЗИНА / KOŠÍK (боковая панель) ========== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-panel__header">
+      <h2 data-cs="Váš košík" data-en="Your cart">Váš košík</h2>
+      <button class="cart-close" id="cartClose" aria-label="Zavřít">✕</button>
+    </div>
+    <div class="cart-panel__body" id="cartBody">
+      <p class="cart-empty" data-cs="Košík je prázdný" data-en="Cart is empty">Košík je prázdný</p>
+    </div>
+    <div class="cart-panel__footer">
+      <div class="cart-total">
+        <span data-cs="Celkem:" data-en="Total:">Celkem:</span>
+        <strong id="cartTotal">0 Kč</strong>
+      </div>
+      <button class="btn btn--primary btn--full" id="goToOrder" data-cs="Přejít k objednávce" data-en="Go to order">Přejít k objednávce</button>
+    </div>
+  </aside>
+
+  <!-- ========== ФОРМА ЗАКАЗА / OBJEDNÁVKA ========== -->
+  <section class="order-section" id="order">
+    <div class="container">
+      <h2 class="section-title text-center" data-cs="Vaše objednávka" data-en="Your order">Vaše objednávka</h2>
+
+      <div class="order-layout">
+
+        <!-- Левая часть: способ получения + данные -->
+        <div class="order-form-wrap">
+
+          <!-- Способ получения -->
+          <div class="form-group">
+            <label class="form-label" data-cs="Způsob doručení" data-en="Delivery method">Způsob doručení</label>
+            <div class="delivery-tabs" id="deliveryTabs">
+              <button class="delivery-tab active" data-type="delivery">
+                <span class="delivery-tab__icon">🚴</span>
+                <span data-cs="Rozvoz" data-en="Delivery">Rozvoz</span>
+              </button>
+              <button class="delivery-tab" data-type="pickup">
+                <span class="delivery-tab__icon">🏠</span>
+                <span data-cs="Osobní odběr" data-en="Pickup">Osobní odběr</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Адрес доставки (показывается только при доставке) -->
+          <div class="form-group" id="addressGroup">
+            <label class="form-label" for="address" data-cs="Adresa doručení" data-en="Delivery address">Adresa doručení</label>
+            <input type="text" id="address" class="form-input" placeholder="Ulice, číslo popisné, Praha" />
+          </div>
+
+          <!-- Контактные данные -->
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="name" data-cs="Jméno" data-en="Name">Jméno</label>
+              <input type="text" id="name" class="form-input" placeholder="Jan Novák" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone" data-cs="Telefon" data-en="Phone">Telefon</label>
+              <input type="tel" id="phone" class="form-input" placeholder="+420 000 000 000" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email" data-cs="E-mail (volitelné)" data-en="E-mail (optional)">E-mail (volitelné)</label>
+            <input type="email" id="email" class="form-input" placeholder="jan@example.com" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="note" data-cs="Poznámka k objednávce" data-en="Order note">Poznámka k objednávce</label>
+            <textarea id="note" class="form-input form-textarea" placeholder="Bez cibule, extra omáčka..."></textarea>
+          </div>
+
+          <!-- ========== СПОСОБ ОПЛАТЫ / ZPŮSOB PLATBY ========== -->
+          <div class="form-group">
+            <label class="form-label" data-cs="Způsob platby" data-en="Payment method">Způsob platby</label>
+            <div class="payment-grid" id="paymentGrid">
+
+              <label class="payment-option" data-pay="card">
+                <input type="radio" name="payment" value="card" checked />
+                <div class="payment-option__inner">
+                  <span class="payment-option__icon">💳</span>
+                  <span class="payment-option__name" data-cs="Kartou online" data-en="Card online">Kartou online</span>
+                  <span class="payment-option__sub">Visa / Mastercard</span>
+                </div>
+              </label>
+
+              <label class="payment-option" data-pay="gopay">
+                <input type="radio" name="payment" value="gopay" />
+                <div class="payment-option__inner">
+                  <span class="payment-option__icon">🟢</span>
+                  <span class="payment-option__name">GoPay</span>
+                  <span class="payment-option__sub" data-cs="Česká platba" data-en="Czech payment">Česká platba</span>
+                </div>
+              </label>
+
+              <label class="payment-option" data-pay="apple">
+                <input type="radio" name="payment" value="apple" />
+                <div class="payment-option__inner">
+                  <span class="payment-option__icon">📱</span>
+                  <span class="payment-option__name">Apple / Google Pay</span>
+                  <span class="payment-option__sub" data-cs="Rychlá platba" data-en="Quick payment">Rychlá platba</span>
+                </div>
+              </label>
+
+              <label class="payment-option" data-pay="cash" id="cashOption">
+                <input type="radio" name="payment" value="cash" />
+                <div class="payment-option__inner">
+                  <span class="payment-option__icon">💵</span>
+                  <span class="payment-option__name" data-cs="Hotově" data-en="Cash">Hotově</span>
+                  <span class="payment-option__sub" data-cs="Při převzetí" data-en="On receipt">Při převzetí</span>
+                </div>
+              </label>
+
+            </div>
+          </div>
+
+          <!-- Данные карты (показываются только при оплате картой) -->
+          <div class="card-details" id="cardDetails">
+            <div class="form-group">
+              <label class="form-label" data-cs="Číslo karty" data-en="Card number">Číslo karty</label>
+              <input type="text" class="form-input" placeholder="1234 5678 9012 3456" maxlength="19" id="cardNumber" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" data-cs="Platnost" data-en="Expiry">Platnost</label>
+                <input type="text" class="form-input" placeholder="MM/YY" maxlength="5" id="cardExpiry" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">CVV</label>
+                <input type="text" class="form-input" placeholder="123" maxlength="3" id="cardCvv" />
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Правая часть: сводка заказа -->
+        <div class="order-summary">
+          <div class="order-summary__inner">
+            <h3 data-cs="Shrnutí objednávky" data-en="Order summary">Shrnutí objednávky</h3>
+            <div id="summaryItems">
+              <p class="cart-empty" data-cs="Zatím nic v košíku" data-en="Nothing in cart yet">Zatím nic v košíku</p>
+            </div>
+            <div class="summary-line">
+              <span data-cs="Mezisoučet:" data-en="Subtotal:">Mezisoučet:</span>
+              <span id="summarySubtotal">0 Kč</span>
+            </div>
+            <div class="summary-line" id="deliveryFeeRow">
+              <span data-cs="Rozvoz:" data-en="Delivery:">Rozvoz:</span>
+              <span id="summaryDelivery">49 Kč</span>
+            </div>
+            <div class="summary-line summary-line--total">
+              <span data-cs="Celkem:" data-en="Total:">Celkem:</span>
+              <strong id="summaryTotal">49 Kč</strong>
+            </div>
+            <button class="btn btn--primary btn--full" id="submitOrder" data-cs="Potvrdit objednávku" data-en="Confirm order">Potvrdit objednávku</button>
+            <p class="order-note" data-cs="* Demo verze — objednávka nebude zpracována." data-en="* Demo version — order will not be processed.">* Demo verze — objednávka nebude zpracována.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== КОНТАКТ / KONTAKT ========== -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <h2 class="section-title" data-cs="Kde nás najdete" data-en="Where to find us">Kde nás najdete</h2>
+        <p>🦊 <strong>Mlsná Líška</strong></p>
+        <p>📍 Náměstí Míru 12, Praha 2</p>
+        <p>📞 <a href="tel:+420777123456">+420 777 123 456</a></p>
+        <p>✉️ <a href="mailto:info@mlsnaliska.cz">info@mlsnaliska.cz</a></p>
+        <div class="hours">
+          <p class="hours__title" data-cs="Otevírací doba:" data-en="Opening hours:">Otevírací doba:</p>
+          <p data-cs="Po–Pá: 11:00 – 22:00" data-en="Mon–Fri: 11:00 – 22:00">Po–Pá: 11:00 – 22:00</p>
+          <p data-cs="So–Ne: 12:00 – 23:00" data-en="Sat–Sun: 12:00 – 23:00">So–Ne: 12:00 – 23:00</p>
+        </div>
+      </div>
+      <div class="contact-map">
+        <!-- Заглушка вместо карты -->
+        <div class="map-placeholder">
+          <span>🗺️</span>
+          <p data-cs="Náměstí Míru 12, Praha 2" data-en="Náměstí Míru 12, Praha 2">Náměstí Míru 12, Praha 2</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ПОДВАЛ / FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="logo"><span class="logo__icon">🦊</span> <span class="logo__text">Mlsná Líška</span></p>
+      <p data-cs="© 2026 Mlsná Líška. Všechna práva vyhrazena." data-en="© 2026 Mlsná Líška. All rights reserved.">© 2026 Mlsná Líška. Všechna práva vyhrazena.</p>
+      <p class="footer__demo" data-cs="Demo projekt — SmartDevPro portfolio" data-en="Demo project — SmartDevPro portfolio">Demo projekt — SmartDevPro portfolio</p>
+    </div>
+  </footer>
+
+  <!-- ========== ВСПЛЫВАШКА УСПЕХ / SUCCESS TOAST ========== -->
+  <div class="toast" id="toast">
+    <span id="toastMsg"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
